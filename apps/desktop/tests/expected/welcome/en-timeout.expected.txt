@@ -1,5 +1,5 @@
-DeepSeek Harness
-DeepSeek Harness
+Tecpie Workbench
+Tecpie Workbench
 Sign in timed out
 Sign in again
 Add API Key

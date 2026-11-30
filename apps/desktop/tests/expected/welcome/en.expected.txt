@@ -1,6 +1,6 @@
-DeepSeek Harness
-DeepSeek Harness
-Welcome to DeepSeek Harness
+Tecpie Workbench
+Tecpie Workbench
+Welcome to Tecpie Workbench
 Build potential. Explore intelligence.
 Sign in
 Add API Key
